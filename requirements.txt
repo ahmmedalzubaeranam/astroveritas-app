@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+joblib
+lightkurve
+scikit-learn
+matplotlib
+lightgbm
